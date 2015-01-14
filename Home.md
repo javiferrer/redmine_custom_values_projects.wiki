@@ -16,7 +16,7 @@ $ rake redmine:plugins:migrate RAILS_ENV=production
 
 * Go to _settings_ within a project.
 * Click on _custom fields_ tabs. A list of possible custom fields will appear.
-* Click on _New customization_ and select the allowed values for this project.
+* Click on _New customization_ and select the allowed values for this project. These will be the only values that appears in the issues form.
 * You can change the customization at any moment.
 
 
